@@ -1,8 +1,7 @@
+<style>
 body {
   display:
     grid;
-  place-items:
-    center;
   background-color:
     "black";
   height:
@@ -12,6 +11,7 @@ body {
   min-height:
     100vh;
 }
+
 .picture {
   width:
     100%;
@@ -26,3 +26,4 @@ body {
   flex:
     1;
 } 
+</style>
