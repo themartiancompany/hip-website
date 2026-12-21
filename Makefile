@@ -192,6 +192,8 @@ build-html-md-pandoc:
 	      "dark-mode.html" \
 	    -H \
 	      "favicon.html" \
+	    -H \
+	      "style.css" \
 	    -V \
 	      title:"" \
 	    -o \
@@ -221,6 +223,8 @@ build-html-rst-pandoc:
 	      "dark-mode.html" \
 	    -H \
 	      "favicon.html" \
+	    -H \
+	      "style.css" \
 	    -o \
 	      "$${PWD}/$${_file%.rst}.html"; \
 	done
