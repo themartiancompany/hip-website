@@ -101,7 +101,6 @@ build-html:
 	  $(MD_FILES) \
 	  $(RST_FILES) \
 	  *".jpg" \
-	  *".css" \
 	  *".html" \
 	  *".tags" \
 	  "$(BUILD_DIR)"; \
@@ -130,7 +129,7 @@ build-html:
 	  -vf \
 	  "$(BUILD_DIR)/favicon.html" \
 	  "$(BUILD_DIR)/google-site-verification.html" \
-	  "$(BUILD_DIR)/"*".css" \
+	  "$(BUILD_DIR)/style.html" \
 	  "$(BUILD_DIR)/"*".tags.html" \
 	  "$(BUILD_DIR)/"*".tags" \
 	  "$(BUILD_DIR)/dark-mode.html" \
@@ -193,7 +192,7 @@ build-html-md-pandoc:
 	    -H \
 	      "favicon.html" \
 	    -H \
-	      "style.css" \
+	      "style.html" \
 	    -V \
 	      title:"" \
 	    -o \
@@ -224,7 +223,7 @@ build-html-rst-pandoc:
 	    -H \
 	      "favicon.html" \
 	    -H \
-	      "style.css" \
+	      "style.html" \
 	    -o \
 	      "$${PWD}/$${_file%.rst}.html"; \
 	done
