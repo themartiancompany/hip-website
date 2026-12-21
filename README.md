@@ -27,8 +27,11 @@
 <div
   style="picture"
 >
-  <img
+  <a
     href="https://hip.humaninstrumentalityproject.org"
+  >
+  <img
     src="front.jpg"
   />
+  </a>
 </div>
